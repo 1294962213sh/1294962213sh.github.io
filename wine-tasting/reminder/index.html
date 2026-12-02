@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1E0A15">
+<meta name="description" content="A reminder for Thursday: Ladies' Wine Tasting at Scarsdale Wine Merchants, December 10, 6–7pm. Where to go, when, and the plan for after.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="See you Thursday · Ladies' Wine Tasting">
+<meta property="og:description" content="December 10 · 6–7pm · Scarsdale Wine Merchants. The plan, the address and dinner after, all in one place.">
+<meta property="og:image" content="https://1294962213sh.github.io/wine-tasting/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>See you Thursday · Ladies' Wine Tasting</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap">
+<style>
+  /* Same plum card as the invitation, then a cream "the plan" card. */
+  :root {
+    --ground: #1E0A15; --card: #3A1226; --card-deep: #220A18;
+    --gold: #D6B36A; --gold-dim: rgba(214,179,106,.55);
+    --cream: #F6E9D2; --cream-soft: #E3CFA6; --berry: #B1304A; --pine: #4C6B55;
+    --paper: #F7EFE1; --paper-line: #D9C9AA; --ink: #2B1620; --ink-soft: #6F5B62;
+    --display: "Cormorant Garamond", "Garamond", "Georgia", serif;
+    --body: "Jost", "Futura", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--ground); color: var(--cream);
+    font-family: var(--body); font-size: 16px; line-height: 1.5;
+    padding-block: 18px 36px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 430px; margin: 0 auto; display: grid; gap: 16px; }
+  .card {
+    position: relative; border-radius: 6px; overflow: hidden;
+    background: radial-gradient(120% 80% at 50% 0%, var(--card) 0%, var(--card-deep) 100%);
+    box-shadow: 0 30px 70px rgba(0,0,0,.5); padding: 14px;
+  }
+  .frame {
+    position: relative; text-align: center; min-width: 0;
+    border: 1px solid var(--gold); outline: 1px solid var(--gold-dim); outline-offset: 3px;
+    padding: 46px 18px 34px;
+  }
+  .art { position: absolute; pointer-events: none; }
+  .corner { width: 118px; height: 118px; }
+  .corner.tl { top: -2px; left: -2px; }
+  .corner.br { bottom: -2px; right: -2px; transform: rotate(180deg); }
+  .sparkle { width: 12px; height: 12px; opacity: .7; }
+  .glasses { display: block; margin: 0 auto 14px; width: 84px; height: 70px; }
+  .eyebrow { margin: 0 0 8px; font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+  h1 { margin: 0; font-family: var(--display); font-weight: 500; font-style: italic; font-size: clamp(36px, 10vw, 46px); line-height: 1.02; color: var(--cream); text-wrap: balance; }
+  .orn { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 18px auto 16px; color: var(--gold); }
+  .orn::before, .orn::after { content: ""; width: 56px; height: 1px; background: var(--gold); opacity: .8; }
+  .orn svg { width: 10px; height: 10px; }
+  .orn.sm { margin: 16px auto 14px; } .orn.sm::before, .orn.sm::after { width: 28px; }
+  .when { margin: 0; font-family: var(--display); font-size: 24px; line-height: 1.2; color: var(--cream); }
+  .where { margin: 6px 0 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--cream-soft); }
+  .note { text-wrap: balance; margin: 16px auto 0; max-width: 34ch; font-family: var(--display); font-size: 19px; line-height: 1.45; color: var(--cream-soft); }
+  .note em { font-style: italic; color: var(--cream); }
+  .sign { margin: 16px 0 0; font-family: var(--display); font-style: italic; font-size: 20px; color: var(--gold); }
+
+  /* The plan */
+  .plan { background: var(--paper); color: var(--ink); border-radius: 6px; padding: 22px 18px 20px; box-shadow: 0 16px 40px rgba(0,0,0,.35); color-scheme: light; position: relative; }
+  .plan::before { content: ""; position: absolute; inset: 7px; border: 1px solid var(--paper-line); border-radius: 3px; pointer-events: none; }
+  .plan > * { position: relative; }
+  .plan h2 { font-family: var(--display); font-weight: 500; font-size: 28px; margin: 0 0 14px; color: var(--card); line-height: 1.1; }
+  #pick-h { white-space: nowrap; font-size: clamp(19px, 7vw, 28px); letter-spacing: -.005em; }
+  .row { display: grid; grid-template-columns: 74px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--paper-line); align-items: start; }
+  .row:first-of-type { border-top: 0; padding-top: 0; }
+  .row .k { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; padding-top: 4px; }
+  .row .v { font-family: var(--display); font-size: 19px; line-height: 1.35; color: var(--ink); }
+  .row .rl { display: block; width: max-content; margin-top: 3px; color: var(--card); text-decoration: underline; text-underline-offset: 2px; }
+  .row .v small { text-wrap: balance; display: block; font-family: var(--body); font-size: 13px; color: var(--ink-soft); margin-top: 2px; line-height: 1.45; }
+  .btns { display: grid; gap: 8px; margin-top: 16px; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; font: 500 14px var(--body); letter-spacing: .12em; text-transform: uppercase; padding: 14px; border-radius: 4px; border: 1px solid var(--card); cursor: pointer; text-decoration: none; color: var(--card); background: #fff; }
+  .btn.primary { background: var(--card); color: var(--cream); }
+  .btn:hover { filter: brightness(1.05); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .lbl { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; margin: 16px 0 8px; }
+  #small { white-space: nowrap; text-wrap: initial; font-size: clamp(11px, 3.4vw, 13px); }
+  .small { text-wrap: balance; font-size: 13px; color: var(--ink-soft); margin: 14px 0 0; text-align: center; line-height: 1.5; }
+
+  /* Wine picks */
+  .plan .lede { text-wrap: balance; margin: -6px 0 14px; color: var(--ink-soft); font-size: 14px; line-height: 1.5; }
+  .chips { display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .glbl { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; margin: 10px 0 0; }
+  .glbl.t { margin: 10px 0 8px; }
+  .chips .glbl:first-child { margin-top: 0; }
+  .chip { font: 500 14px var(--body); padding: 8px 12px; border-radius: 4px; cursor: pointer; border: 1px solid var(--paper-line); background: #fff; color: var(--card); display: flex; align-items: baseline; justify-content: space-between; gap: 10px; text-align: left; }
+  .chip .nm { display: flex; align-items: baseline; gap: 7px; min-width: 0; flex-wrap: wrap; }
+  .chip b { font: 600 16px var(--display); letter-spacing: .01em; line-height: 1.2; }
+  .chip small { font-size: 11px; color: var(--ink-soft); font-weight: 400; white-space: nowrap; }
+  .chip .pr { font: 500 13px var(--body); color: var(--ink-soft); font-variant-numeric: tabular-nums; flex: none; }
+  .chip[aria-pressed="true"] .pr { color: var(--cream-soft); }
+  .chip[aria-pressed="true"] { border-color: var(--card); }
+  .chip[aria-pressed="true"] { background: var(--card); color: var(--cream); }
+  .chip[aria-pressed="true"] small { color: var(--cream-soft); }
+  .chip.wide { justify-content: center; margin-top: 8px; border-color: var(--card); } .chip.wide .nm { justify-content: center; }
+  .chip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .err { color: var(--berry); font-size: 13px; margin: 10px 0 0; text-align: center; }
+  .done { text-align: center; padding: 4px 0 0; }
+  .done h3 { font-family: var(--display); font-weight: 500; font-size: 26px; margin: 0 0 4px; color: var(--card); }
+  .done p { text-wrap: balance; margin: 0; color: var(--ink-soft); font-size: 14px; }
+  .peek, .chg { display: block; margin: 14px auto 0; font: 500 13px var(--body); color: var(--berry); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .peek:focus-visible, .chg:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .tally { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--paper-line); text-align: left; }
+  .tally h3 { margin: 0 0 12px; font: 500 11px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+  .trow { display: grid; grid-template-columns: 138px minmax(0, 1fr) 22px; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 13px; line-height: 1.25; color: var(--ink); }
+  .trow .d small { display: block; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--berry); line-height: 1.2; }
+  .trow .bar { height: 8px; border-radius: 999px; background: #EBE0CC; overflow: hidden; }
+  .trow .bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--card); transition: width .9s cubic-bezier(.3,.7,.2,1); }
+  .trow.lead .bar i { background: var(--berry); }
+  .trow .n { text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .tnote { text-wrap: balance; margin: 6px 0 0; font-size: 12px; color: var(--ink-soft); }
+  .credit { margin: -10px 0 0; text-align: center; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: rgba(246,233,210,.5); }
+  .credit a { color: inherit; opacity: .75; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+  .credit a:hover { opacity: 1; }
+  .cal { text-align: center; font-size: 12px; color: rgba(246,233,210,.6); margin: 0; }
+  .cal a { color: var(--cream-soft); text-decoration: underline; text-underline-offset: 3px; }
+  .small a { color: var(--card); text-decoration: underline; text-underline-offset: 2px; }
+  .foot { text-align: center; font-size: 10px; color: rgba(246,233,210,.5); letter-spacing: .2em; text-transform: uppercase; }
+
+  /* Motion: same quiet shimmer as the invitation */
+  @media (prefers-reduced-motion: no-preference) {
+    .corner .vine { stroke-dasharray: 320; animation: draw 1.8s ease-out both; }
+    .corner .pop { animation: pop .5s ease-out both; }
+    .corner .pop:nth-of-type(1) { animation-delay: .9s } .corner .pop:nth-of-type(2) { animation-delay: 1.05s }
+    .corner .pop:nth-of-type(3) { animation-delay: 1.2s } .corner .pop:nth-of-type(4) { animation-delay: 1.35s } .corner .pop:nth-of-type(5) { animation-delay: 1.5s }
+    .corner { animation: glow 5s ease-in-out 2.5s infinite; }
+    .sparkle { animation: twinkle 3.2s ease-in-out infinite; }
+    .sparkle.s2 { animation-delay: .8s; animation-duration: 4.1s } .sparkle.s3 { animation-delay: 1.6s; animation-duration: 2.7s } .sparkle.s4 { animation-delay: 2.3s; animation-duration: 3.6s } .sparkle.s5 { animation-delay: 1.1s; animation-duration: 4.6s } .sparkle.s6 { animation-delay: 2.9s; animation-duration: 3.9s } .sparkle.s7 { animation-delay: .4s; animation-duration: 5.2s }
+    .glasses { animation: clink 6s ease-in-out 1.2s infinite; transform-origin: 50% 90%; }
+    .frame { animation: breathe 6s ease-in-out 2s infinite; }
+    .frame::after { content: ""; position: absolute; inset: -1px; pointer-events: none; background: linear-gradient(115deg, transparent 42%, rgba(255,244,214,.07) 50%, transparent 58%); background-size: 260% 100%; animation: sweep 9s ease-in-out 2.5s infinite; }
+    h1 { background: linear-gradient(110deg, var(--cream) 40%, #FFF7E0 50%, var(--cream) 60%); background-size: 260% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: lift .8s ease-out .4s both, sheen 7s ease-in-out 2.5s infinite; }
+    .eyebrow, .orn, .when, .where, .note, .sign { animation: lift .8s ease-out both; }
+    .eyebrow { animation-delay: .3s } .orn { animation-delay: .6s } .when { animation-delay: .7s } .where { animation-delay: .8s } .note { animation-delay: .9s } .sign { animation-delay: 1s }
+  }
+  @keyframes draw { from { stroke-dashoffset: 320 } to { stroke-dashoffset: 0 } }
+  @keyframes pop { from { opacity: 0; transform: scale(.4) } to { opacity: 1; transform: scale(1) } }
+  @keyframes lift { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+  @keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.7) rotate(0deg) } 50% { opacity: 1; transform: scale(1.15) rotate(20deg) } }
+  @keyframes breathe { 0%,100% { box-shadow: 0 0 0 0 rgba(214,179,106,0); border-color: var(--gold) } 50% { box-shadow: 0 0 22px 0 rgba(214,179,106,.28), inset 0 0 18px rgba(214,179,106,.08); border-color: #EAD08E } }
+  @keyframes sweep { 0% { background-position: 130% 0 } 35%,100% { background-position: -130% 0 } }
+  @keyframes sheen { 0% { background-position: 130% 0 } 40%,100% { background-position: -130% 0 } }
+  @keyframes glow { 0%,100% { opacity: .85; filter: drop-shadow(0 0 0 rgba(214,179,106,0)) } 50% { opacity: 1; filter: drop-shadow(0 0 3px rgba(214,179,106,.55)) } }
+  @keyframes clink { 0%,100% { transform: rotate(0deg) } 6% { transform: rotate(-2deg) } 12% { transform: rotate(1.5deg) } 18% { transform: rotate(0deg) } }
+</style>
+</head><body>
+
+<div class="wrap">
+  <section class="card" aria-label="Reminder">
+    <div class="frame">
+      <svg class="art corner tl" viewBox="0 0 118 118" aria-hidden="true">
+        <path class="vine" d="M4 6 C 30 10, 40 40, 70 36 S 104 20, 114 6" fill="none" stroke="#D6B36A" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="vine" d="M6 4 C 10 30, 40 40, 36 70 S 20 104, 6 114" fill="none" stroke="#D6B36A" stroke-width="1.1" stroke-linecap="round"/>
+        <g class="pop" style="transform-origin:46px 30px"><path d="M46 20 L46 40 M46 24 L40 30 M46 24 L52 30 M46 30 L40 36 M46 30 L52 36" stroke="#4C6B55" stroke-width="1.3" stroke-linecap="round" fill="none"/></g>
+        <g class="pop" style="transform-origin:30px 46px"><path d="M20 46 L40 46 M24 46 L30 40 M24 46 L30 52 M30 46 L36 40 M30 46 L36 52" stroke="#4C6B55" stroke-width="1.3" stroke-linecap="round" fill="none"/></g>
+        <g class="pop" style="transform-origin:22px 22px"><circle cx="19" cy="19" r="3" fill="#B1304A"/><circle cx="25" cy="22" r="3" fill="#B1304A"/><circle cx="21" cy="26" r="3" fill="#B1304A"/></g>
+        <g class="pop" style="transform-origin:84px 28px"><path d="M78 28 Q84 20 90 28 Q84 36 78 28 Z" fill="#D6B36A"/></g>
+        <g class="pop" style="transform-origin:28px 84px"><path d="M28 78 Q36 84 28 90 Q20 84 28 78 Z" fill="#D6B36A"/></g>
+      </svg>
+      <svg class="art corner br" viewBox="0 0 118 118" aria-hidden="true">
+        <path class="vine" d="M4 6 C 30 10, 40 40, 70 36 S 104 20, 114 6" fill="none" stroke="#D6B36A" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="vine" d="M6 4 C 10 30, 40 40, 36 70 S 20 104, 6 114" fill="none" stroke="#D6B36A" stroke-width="1.1" stroke-linecap="round"/>
+        <g class="pop" style="transform-origin:46px 30px"><path d="M46 20 L46 40 M46 24 L40 30 M46 24 L52 30 M46 30 L40 36 M46 30 L52 36" stroke="#4C6B55" stroke-width="1.3" stroke-linecap="round" fill="none"/></g>
+        <g class="pop" style="transform-origin:30px 46px"><path d="M20 46 L40 46 M24 46 L30 40 M24 46 L30 52 M30 46 L36 40 M30 46 L36 52" stroke="#4C6B55" stroke-width="1.3" stroke-linecap="round" fill="none"/></g>
+        <g class="pop" style="transform-origin:22px 22px"><circle cx="19" cy="19" r="3" fill="#B1304A"/><circle cx="25" cy="22" r="3" fill="#B1304A"/><circle cx="21" cy="26" r="3" fill="#B1304A"/></g>
+        <g class="pop" style="transform-origin:84px 28px"><path d="M78 28 Q84 20 90 28 Q84 36 78 28 Z" fill="#D6B36A"/></g>
+        <g class="pop" style="transform-origin:28px 84px"><path d="M28 78 Q36 84 28 90 Q20 84 28 78 Z" fill="#D6B36A"/></g>
+      </svg>
+      <svg class="art sparkle s1" style="top:16%;right:12%" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s2" style="top:34%;left:9%" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s3" style="top:56%;right:9%" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s4" style="bottom:30%;left:11%;width:8px;height:8px" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s5" style="top:10%;left:40%;width:8px;height:8px" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s6" style="top:12%;right:34%;width:7px;height:7px" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+      <svg class="art sparkle s7" style="bottom:18%;right:22%;width:9px;height:9px" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z" fill="#D6B36A"/></svg>
+
+      <!-- Two glasses meeting -->
+      <svg class="glasses" viewBox="0 0 84 70" aria-hidden="true">
+        <g transform="rotate(-14 30 60)">
+          <path d="M14 4 H42 Q42 34 28 38 Q14 34 14 4 Z" fill="#8E2443" stroke="#D6B36A" stroke-width="1.3"/>
+          <path d="M14 4 H42 L42 16 Q28 10 14 16 Z" fill="#3A1226"/>
+          <path d="M14 4 H42 Q42 34 28 38 Q14 34 14 4 Z" fill="none" stroke="#D6B36A" stroke-width="1.3"/>
+          <line x1="28" y1="38" x2="28" y2="58" stroke="#D6B36A" stroke-width="1.3"/>
+          <line x1="17" y1="60" x2="39" y2="60" stroke="#D6B36A" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(14 54 60)">
+          <path d="M42 4 H70 Q70 34 56 38 Q42 34 42 4 Z" fill="#8E2443" stroke="#D6B36A" stroke-width="1.3"/>
+          <path d="M42 4 H70 L70 16 Q56 10 42 16 Z" fill="#3A1226"/>
+          <path d="M42 4 H70 Q70 34 56 38 Q42 34 42 4 Z" fill="none" stroke="#D6B36A" stroke-width="1.3"/>
+          <line x1="56" y1="38" x2="56" y2="58" stroke="#D6B36A" stroke-width="1.3"/>
+          <line x1="45" y1="60" x2="67" y2="60" stroke="#D6B36A" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+        <path d="M42 2 L43 6 L47 7 L43 8 L42 12 L41 8 L37 7 L41 6 Z" fill="#FFF4D6"/>
+      </svg>
+
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 id="title"></h1>
+      <div class="orn" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 0 L6.2 3.8 L10 5 L6.2 6.2 L5 10 L3.8 6.2 L0 5 L3.8 3.8 Z" fill="currentColor"/></svg></div>
+      <p class="when" id="when"></p>
+      <p class="where" id="where"></p>
+      <p class="note" id="note"></p>
+      <p class="sign" id="sign"></p>
+    </div>
+  </section>
+
+  <section class="plan" aria-label="The plan">
+    <h2>The plan</h2>
+    <div id="rows"></div>
+    <p class="small" id="small"></p>
+  </section>
+
+  <section class="plan" aria-label="What would you like to taste?">
+    <div id="pick-view">
+      <h2 id="pick-h">What would you like to taste?</h2>
+      <p class="lede" id="pick-lede"></p>
+      <div class="chips" id="chips" role="group" aria-label="Wine styles"></div>
+      <div class="btns" style="margin-top:14px"><button class="btn primary" id="send" type="button">Send my picks</button></div>
+      <p class="err" id="perr" hidden></p>
+      <button type="button" class="peek" id="peek" hidden aria-expanded="false">See the votes so far</button>
+    </div>
+    <div id="done-view" class="done" hidden>
+      <h3 id="done-h"></h3>
+      <p id="done-p"></p>
+      <button class="chg" id="change" type="button">Change my picks</button>
+    </div>
+    <div class="tally" id="tally" hidden></div>
+  </section>
+
+  <p class="cal">Add to calendar: <a id="cal-google" target="_blank" rel="noopener">Google</a> · <a id="cal-apple">Apple</a></p>
+  <p class="foot" id="foot"></p>
+  <p class="credit"><a href="https://1294962213sh.github.io/invites/?ref=guest" target="_blank" rel="noopener">&#10022; Invitation by Invite as Art</a></p>
+</div>
+
+<script>
+/* ========= REMINDER SETTINGS — the only part to edit ========= */
+const REMIND = {
+  eventName: "Ladies' Wine Tasting",
+  eyebrow: "Less than one week to go",
+  title: "See you Thursday",
+  when: "Thursday, December 10<br>6–7pm",
+  whereShort: "Scarsdale Wine Merchants",
+  note: "We start at six, so come a few minutes early and we'll begin together. A glass in hand, the semester nearly done — I can't wait.",
+  sign: "— Shen",
+  address: "Scarsdale Wine Merchants, 30 East Pkwy, Scarsdale, NY 10583",
+  dinnerAddress: "Chat, 1 Christie Pl, Scarsdale, NY 10583",
+  start: "2026-12-10T18:00:00", end: "2026-12-10T19:00:00", tz: "America/New_York",
+  icsFile: "../wine-tasting.ics",
+  rows: [
+    { k: "When",  v: "Thursday, December 10", s: "6–7pm. The tasting starts at six, so aim for a few minutes before." },
+    { k: "Where", v: "Scarsdale Wine Merchants", s: "30 East Parkway, Scarsdale.", link: { text: "Open in Maps", maps: true } },
+    { k: "After", v: "Dinner at Chat", s: "7:30pm or earlier, in Scarsdale village.", link: { text: "Open in Maps", href: "https://maps.google.com/?q=" + encodeURIComponent("Chat, 1 Christie Pl, Scarsdale, NY 10583") } },
+    { k: "Tasting", v: "Only what we drink", s: "The tasting costs just the wines we open. I'll settle with the store, tally it up, and share my Venmo afterward so we can split it." },
+    { k: "Dinner", v: "Your own order", s: "We'll either split the bill at the table, or I'll put it on my card and you Venmo me for what you ordered." }
+  ],
+  small: "Plans changed? <a href=\"../\">Update your reply</a> on the invitation.",
+
+  // Wine poll — anonymous. Guests tap every style they'd like ("No preference" is exclusive),
+  // then see where the votes stand. One vote per phone; "Change my picks" replaces it.
+  wine: {
+    lede: "The sommelier's shortlist. We'll open five or six — tap any you'd like and the most-wanted make the lineup.",
+    showPrices: true,   // true = show the store's price next to each wine
+    options: [
+      { group: "Sparkling", value: "Schramsberg Brut Rose Mirabelle NV", label: "Schramsberg Brut Rosé", sub: "California", price: 38 },
+      { group: "Sparkling", value: "Champagne Gamet Rive Droite NV", label: "Gamet “Rive Droite”", sub: "grower Champagne", price: 49 },
+      { group: "Sparkling", value: "Champagne Bollinger Special Cuvee NV", label: "Bollinger Special Cuvée", sub: "Champagne", price: 85 },
+      { group: "White", value: "Mount Eden Chardonnay", label: "Mount Eden Chardonnay", sub: "California", price: 26 },
+      { group: "White", value: "Les Heritiers du Comte Lafon Vire-Clesse 2024", label: "Lafon Viré-Clessé", sub: "Burgundy Chardonnay", price: 55 },
+      { group: "White", value: "Pierre Martin Sancerre Chavignol 2025", label: "Pierre Martin Sancerre", sub: "Loire", price: 39 },
+      { group: "White", value: "Merry Edwards Sauvignon Blanc 2024", label: "Merry Edwards Sauv. Blanc", sub: "California", price: 49 },
+      { group: "White", value: "Donnhoff Estate Dry Riesling 2025", label: "Dönnhoff Dry Riesling", sub: "Germany", price: 25 },
+      { group: "White", value: "Calabretta Carricante Bianco 2025", label: "Calabretta Carricante", sub: "Sicily", price: 28 },
+      { group: "Red", value: "Stags Leap Artemis", label: "Stag’s Leap Artemis", sub: "Napa Cab", price: 89 },
+      { group: "Red", value: "Brane Cantenac Le Baron de Brane 2021", label: "Le Baron de Brane", sub: "Bordeaux", price: 48 },
+      { group: "Red", value: "Raeburn Cabernet Sauvignon", label: "Raeburn Cabernet", sub: "California", price: 20 },
+      { group: "Red", value: "Joseph Swan Pinot Noir", label: "Joseph Swan Pinot Noir", sub: "Sonoma", price: 45 },
+      { group: "Red", value: "Domaine des Moirots Givry Rouge 2022", label: "Moirots Givry", sub: "Burgundy Pinot", price: 34 },
+      { group: "Red", value: "COS Cerasuolo di Vittoria Classico 2022", label: "COS Cerasuolo", sub: "Sicily", price: 36 },
+      { group: "Red", value: "Clos St Antonin Chateauneuf du Pape 2022", label: "Clos St Antonin CdP", sub: "Châteauneuf", price: 56 },
+      { value: "No preference", label: "No preference — surprise me", sub: "", wide: true, exclusive: true }
+    ],
+
+    // Google Form connection — fill in once the "Wine picks" form exists. Empty action = preview (nothing is sent).
+    // picks = the checkbox question (its options must match the values above exactly); phone = a hidden short-answer
+    // question that holds a random id per phone, so a changed vote replaces the old one in the sheet.
+    form: { action: "https://docs.google.com/forms/d/e/1FAIpQLScyS3XxgQ23V9x2efh3nvJBjBUAR-i84VgjKNz-OWWxTArRsA/formResponse", picks: "entry.769960", phone: "entry.1688709978" },
+    // Counts-only "Tally" tab of the sheet, published as CSV: one row per option + "replies". Empty hides the chart.
+    resultsCsv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQp69_5Gj4nQ4-Rs2GrcJ81nW5ARiCy0nlys6RmOg_tpLOAKOLmbuXcRrDgYLZFQUsDEsJqzzsUnNp2/pub?gid=2092179610&single=true&output=csv"
+  }
+};
+/* ============================================================== */
+
+const $ = id => document.getElementById(id);
+$("eyebrow").textContent = REMIND.eyebrow; $("title").textContent = REMIND.title;
+$("when").innerHTML = REMIND.when; $("where").textContent = REMIND.whereShort;
+$("note").textContent = REMIND.note; $("sign").textContent = REMIND.sign; $("foot").remove();
+$("small").innerHTML = REMIND.small; document.title = REMIND.title + " · " + REMIND.eventName;
+
+const rows = $("rows");
+REMIND.rows.forEach(r => {
+  const d = document.createElement("div"); d.className = "row";
+  d.innerHTML = '<div class="k"></div><div class="v"><span></span><small></small></div>';
+  d.querySelector(".k").textContent = r.k; d.querySelector(".v span").textContent = r.v;
+  const s = d.querySelector("small"); if (r.s) s.textContent = r.s; else s.remove();
+  if (r.link) { const a = document.createElement("a"); a.className = "rl"; a.textContent = r.link.text; a.target = "_blank"; a.rel = "noopener";
+    a.href = r.link.maps ? "https://maps.google.com/?q=" + encodeURIComponent(REMIND.address) : r.link.href; (r.s ? s : d.querySelector(".v")).append(a); }
+  rows.appendChild(d);
+});
+
+const stamp = s => s.replace(/[-:]/g, "");
+$("cal-google").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+  + "&text=" + encodeURIComponent(REMIND.eventName)
+  + "&dates=" + stamp(REMIND.start) + "/" + stamp(REMIND.end)
+  + "&ctz=" + encodeURIComponent(REMIND.tz)
+  + "&location=" + encodeURIComponent(REMIND.address);
+$("cal-apple").href = REMIND.icsFile;
+
+/* ---- Wine poll (anonymous) ---- */
+const W = REMIND.wine, wform = W.form || {};
+const isPreview = !wform.action;
+const tallyOn = !!W.resultsCsv;
+const pickStore = "picks:" + REMIND.eventName;
+$("pick-lede").textContent = W.lede;
+let picked = new Set();
+const chips = $("chips");
+let lastGroup = null;
+W.options.forEach(o => {
+  if (o.group && o.group !== lastGroup) { const h = document.createElement("div"); h.className = "glbl"; h.textContent = o.group; chips.appendChild(h); lastGroup = o.group; }
+  const b = document.createElement("button"); b.type = "button"; b.className = "chip" + (o.wide ? " wide" : "");
+  b.innerHTML = '<span class="nm"><b></b><small></small></span><span class="pr"></span>';
+  b.querySelector("b").textContent = o.label; b.querySelector("small").textContent = o.sub || "";
+  b.querySelector(".pr").textContent = (W.showPrices && o.price) ? "$" + o.price : "";
+  b.dataset.value = o.value; b.setAttribute("aria-pressed", "false");
+  b.onclick = () => {
+    if (o.exclusive) { picked = picked.has(o.value) ? new Set() : new Set([o.value]); }
+    else { picked.has(o.value) ? picked.delete(o.value) : picked.add(o.value); W.options.filter(x => x.exclusive).forEach(x => picked.delete(x.value)); }
+    syncChips(); $("perr").hidden = true;
+  };
+  chips.appendChild(b);
+});
+function syncChips() { [...chips.children].forEach(b => b.setAttribute("aria-pressed", picked.has(b.dataset.value))); }
+
+// A random id per phone (never shown) so a changed vote replaces the old one in the sheet.
+let saved = null;
+try { saved = JSON.parse(localStorage.getItem(pickStore) || "null"); } catch (e) {}
+const phoneId = (saved && saved.id) || Math.random().toString(36).slice(2, 10);
+
+/* live tally — same approach as the invitation's date poll: Google serves the published sheet from
+   several servers that lag each other, so ask six copies and keep the one with the most replies. */
+let tallyData = null, baseline = null, tallyRun = 0;
+async function fetchOnce(k) {
+  const r = await fetch(W.resultsCsv + "&t=" + Date.now() + k, { cache: "no-store" });
+  if (!r.ok) throw new Error(r.status);
+  const map = {};
+  (await r.text()).trim().split(/\r?\n/).slice(1).forEach(line => {
+    const i = line.lastIndexOf(","); map[line.slice(0, i).replace(/^"|"$/g, "")] = parseInt(line.slice(i + 1), 10) || 0;
+  });
+  return map;
+}
+async function fetchTally() {
+  const got = (await Promise.allSettled([0, 1, 2, 3, 4, 5].map(fetchOnce))).filter(x => x.status === "fulfilled").map(x => x.value);
+  tallyData = got.length ? got.reduce((a, c) => ((c.replies || 0) > (a.replies || 0) ? c : a)) : null;
+  return tallyData;
+}
+function renderTally(myPicks, addMine) {
+  const el = $("tally");
+  const data = tallyData || {};
+  const count = o => { const mine = myPicks.includes(o.value); return Math.max((data[o.value] || 0) + (addMine && mine ? 1 : 0), mine ? 1 : 0); };
+  const replies = Math.max((data.replies || 0) + (addMine ? 1 : 0), myPicks.length ? 1 : 0);
+  const all = W.options.map(o => ({ o, n: count(o) }));
+  const max = Math.max(1, ...all.map(x => x.n));
+  el.innerHTML = "<h3>Where the votes stand</h3>";
+  const groups = [...new Set(W.options.filter(o => o.group).map(o => o.group))];
+  let any = false;
+  groups.forEach(g => {
+    const rows = all.filter(x => x.o.group === g && x.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
+    if (!rows.length) return;
+    any = true;
+    const h = document.createElement("div"); h.className = "glbl t"; h.textContent = g; el.appendChild(h);
+    rows.forEach((x, i) => {
+      const row = document.createElement("div"); row.className = "trow" + (i === 0 ? " lead" : "");
+      row.innerHTML = '<div class="d"></div><div class="bar"><i></i></div><div class="n"></div>';
+      row.querySelector(".d").textContent = x.o.label;
+      if (myPicks.includes(x.o.value)) { const m = document.createElement("small"); m.textContent = "your pick"; row.querySelector(".d").appendChild(m); }
+      row.querySelector(".n").textContent = x.n; el.appendChild(row);
+      requestAnimationFrame(() => requestAnimationFrame(() => { row.querySelector("i").style.width = (x.n / max * 100) + "%"; }));
+    });
+  });
+  const np = all.find(x => x.o.exclusive);
+  const note = document.createElement("p"); note.className = "tnote";
+  note.textContent = !any && !(np && np.n)
+    ? "No votes yet. Yours can be the first."
+    : replies + (replies === 1 ? " reply" : " replies") + " so far" + (np && np.n ? " · " + np.n + " happy with anything" : "") + " · top three per group";
+  el.appendChild(note); el.hidden = false;
+}
+async function showTally(myPicks, justVoted) {
+  const el = $("tally"); const run = ++tallyRun; let shown = null;
+  if (!tallyOn) { if (myPicks.length) { tallyData = null; renderTally(myPicks, false); } return; }   // preview: show just your own vote
+  const draw = async (first) => {
+    await fetchTally();
+    if (run !== tallyRun || (!first && el.hidden)) return;
+    let add = false;
+    if (justVoted) add = !(baseline && tallyData && (tallyData.replies || 0) > (baseline.replies || 0));
+    else if (tallyData) baseline = tallyData;
+    const sig = JSON.stringify([tallyData, add]); if (!first && sig === shown) return; shown = sig;
+    renderTally(myPicks, add);
+  };
+  await draw(true);
+  [4000, 12000].forEach(ms => setTimeout(() => draw(false), ms));
+}
+
+function showDone(p, returning) {
+  const list = p.picks.length === 1 && /no preference/i.test(p.picks[0]) ? "no preference — happy to be surprised" : p.picks.map(v => (W.options.find(o => o.value === v) || {}).label || v).join(", ");
+  $("done-h").textContent = returning ? "Your picks are in" : "Noted!";
+  $("done-p").textContent = "You picked: " + list + ".";
+  $("pick-view").hidden = true; $("done-view").hidden = false;
+  showTally(p.picks, !returning);
+}
+$("change").onclick = () => { $("done-view").hidden = true; $("pick-view").hidden = false; $("tally").hidden = true; $("peek").hidden = !tallyOn; };
+$("peek").hidden = !tallyOn;
+$("peek").onclick = async () => {
+  const open = $("peek").getAttribute("aria-expanded") === "true";
+  if (open) { $("tally").hidden = true; $("peek").setAttribute("aria-expanded", "false"); $("peek").textContent = "See the votes so far"; return; }
+  $("peek").setAttribute("aria-expanded", "true"); $("peek").textContent = "Hide the votes";
+  await showTally([...picked], false);
+};
+
+$("send").onclick = async () => {
+  const err = $("perr");
+  if (!picked.size) { err.textContent = "Tap at least one, or “No preference”."; err.hidden = false; return; }
+  const p = { id: phoneId, picks: W.options.map(o => o.value).filter(v => picked.has(v)), at: Date.now() };
+  $("send").disabled = true; $("send").textContent = "Sending…";
+  if (tallyOn && !baseline) { try { baseline = await fetchTally(); } catch (e) {} }
+  if (!isPreview) {
+    try {
+      const fd = new FormData(); p.picks.forEach(v => fd.append(wform.picks, v)); fd.append(wform.phone, p.id);
+      await fetch(wform.action, { method: "POST", mode: "no-cors", body: fd });
+    } catch (e) {
+      err.textContent = "Couldn't send just now. Check your connection and tap Send again."; err.hidden = false;
+      $("send").disabled = false; $("send").textContent = "Send my picks"; return;
+    }
+  }
+  try { localStorage.setItem(pickStore, JSON.stringify(p)); } catch (e) {}
+  $("send").disabled = false; $("send").textContent = "Send my picks";
+  showDone(p, false);
+};
+if (saved && saved.picks) { picked = new Set(saved.picks); syncChips(); showDone(saved, true); }
+if (isPreview) { const n = document.createElement("p"); n.className = "small"; n.textContent = "Preview · try it out, nothing is saved yet."; $("pick-view").appendChild(n); }
+</script>
+</body></html>
